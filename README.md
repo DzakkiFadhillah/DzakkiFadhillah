@@ -1,4 +1,3 @@
-```md
 <div align="center">
   <img src="assets/banner.svg" width="100%" alt="Dzakki Ahmad Fadhillah - Banner" />
 
@@ -33,4 +32,3 @@ Currently exploring different programming languages, experimenting with small pr
 <div align="center">
   <sub>Learning today, building tomorrow.</sub>
 </div>
-```
