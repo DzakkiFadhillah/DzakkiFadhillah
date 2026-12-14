@@ -1,9 +1,9 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:08080f,35:211044,70:5425a8,100:08080f&text=DZAKKI%20AHMAD%20FADHILLAH&fontColor=ffffff&fontSize=32&fontAlignY=40&desc=Mahasiswa%20Sistem%20Informasi%20%7C%20Universitas%20Gunadarma&descSize=13&descAlignY=60&animation=fadeIn" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:08080f,35:211044,70:5425a8,100:08080f&text=DZAKKI%20AHMAD%20FADHILLAH&fontColor=ffffff&fontSize=32&fontAlignY=40&desc=Information%20Systems%20Student&descSize=14&descAlignY=60&animation=fadeIn" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=2500&pause=800&color=B794F6&center=true&vCenter=true&width=600&lines=Halo%2C+selamat+datang+di+profilku!;Sedang+belajar+dan+bereksperimen+dengan+kode.;Terus+belajar%2C+terus+berkembang." />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=2500&pause=800&color=B794F6&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub+profile.;Exploring+the+world+of+programming.;Learning%2C+Building%2C+and+Growing." />
 
 <br/>
 
@@ -18,17 +18,17 @@
 
 ---
 
-### Tentang Saya
+### About Me
 
-Halo! Saya Dzakki Ahmad Fadhillah, mahasiswa Sistem Informasi di Universitas Gunadarma.
+Hi! I'm **Dzakki Ahmad Fadhillah**, an Information Systems student at Universitas Gunadarma, Indonesia.
 
-Saya tertarik dengan dunia pemrograman dan teknologi. Saat ini saya masih dalam tahap belajar, mencoba berbagai bahasa pemrograman, dan mengembangkan kemampuan melalui latihan serta proyek sederhana.
+I'm interested in programming and technology. Currently, I'm exploring different programming languages, working on small projects, and continuously improving my skills.
 
-### Yang Sedang Saya Pelajari
+### Programming Languages
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=html,css,js,java,python,git,vscode&theme=dark" />
+<img src="https://skillicons.dev/icons?i=html,css,js,java,python&theme=dark" />
 
 </div>
 
@@ -36,9 +36,8 @@ Saya tertarik dengan dunia pemrograman dan teknologi. Saat ini saya masih dalam 
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=13&duration=3000&pause=1000&color=9B72CF&center=true&vCenter=true&width=450&lines=Belajar+sedikit+demi+sedikit.;Tidak+harus+sempurna%2C+yang+penting+berproses." />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=13&duration=3000&pause=1000&color=9B72CF&center=true&vCenter=true&width=450&lines=Always+Learning.+Always+Growing.;One+Step+Closer+Every+Day." />
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:5425a8,60:211044,100:08080f&height=100&section=footer" />
 
 </div>
-
