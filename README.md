@@ -1,30 +1,38 @@
 
+<!-- ===================== HERO ===================== -->
+
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:08080f,35:211044,70:5425a8,100:08080f&text=DZAKKI%20AHMAD%20FADHILLAH&fontColor=ffffff&fontSize=32&fontAlignY=40&desc=Information%20Systems%20Student&descSize=14&descAlignY=60&animation=fadeIn" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:080810,25:160e2b,55:39206c,80:6d3ab2,100:080810&text=DZAKKI%20AHMAD%20FADHILLAH&fontColor=ffffff&fontSize=34&fontAlignY=38&desc=INFORMATION%20SYSTEMS%20STUDENT%20%E2%80%A2%20GUNADARMA%20UNIVERSITY&descSize=12&descAlignY=56&animation=fadeIn" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=2500&pause=800&color=B794F6&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub+profile.;Exploring+the+world+of+programming.;Learning%2C+Building%2C+and+Growing." />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2200&pause=850&color=C4A1FF&center=true&vCenter=true&width=650&lines=Turning+Curiosity+Into+Code.;Learning+One+Line+At+A+Time.;Exploring.+Creating.+Improving.;Building+My+Future+Through+Technology." alt="Animated introduction" />
 
 <br/>
 
 <a href="https://github.com/DzakkiFadhillah">
-<img src="https://img.shields.io/badge/GitHub-0b0b12?style=flat-square&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub-11101a?style=flat-square&logo=github&logoColor=white" />
 </a>
 <a href="https://instagram.com/dzakahmdfdhl">
-<img src="https://img.shields.io/badge/Instagram-0b0b12?style=flat-square&logo=instagram&logoColor=d8a4ff" />
+  <img src="https://img.shields.io/badge/Instagram-11101a?style=flat-square&logo=instagram&logoColor=d8a4ff" />
 </a>
 
 </div>
 
+<!-- ===================== ABOUT ===================== -->
+
 ---
 
-### About Me
+<h3 align="center">✦ ABOUT ME</h3>
 
-Hi! I'm **Dzakki Ahmad Fadhillah**, an Information Systems student at Universitas Gunadarma, Indonesia.
+<p align="center">
+  Hi! I'm <b>Dzakki Ahmad Fadhillah</b>, an Information Systems student at Universitas Gunadarma, Indonesia.
+  <br/><br/>
+  I'm interested in programming and technology. Currently exploring different programming languages, experimenting with small projects, and improving my skills along the way.
+</p>
 
-I'm interested in programming and technology. Currently, I'm exploring different programming languages, working on small projects, and continuously improving my skills.
+<!-- ===================== LANGUAGES ===================== -->
 
-### Programming Languages
+<h3 align="center">✦ CURRENTLY EXPLORING</h3>
 
 <div align="center">
 
@@ -32,12 +40,18 @@ I'm interested in programming and technology. Currently, I'm exploring different
 
 </div>
 
----
+<!-- ===================== FOOTER ===================== -->
+
+<br/>
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=13&duration=3000&pause=1000&color=9B72CF&center=true&vCenter=true&width=450&lines=Always+Learning.+Always+Growing.;One+Step+Closer+Every+Day." />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=13&duration=2800&pause=1000&color=A78BFA&center=true&vCenter=true&width=450&lines=Stay+Curious.;Keep+Building.;Never+Stop+Learning." alt="Animated closing message" />
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:5425a8,60:211044,100:08080f&height=100&section=footer" />
+<br/>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:6d3ab2,55:24123f,100:080810&height=110&section=footer" />
+
+<sub>Made with curiosity and a little bit of code.</sub>
 
 </div>
