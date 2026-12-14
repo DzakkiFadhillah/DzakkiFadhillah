@@ -1,71 +1,53 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:05040A,30:120B20,65:35205C,100:080610&text=DZAKKI%20AHMAD%20FADHILLAH&fontSize=32&fontColor=E9DDFF&fontAlignY=40&desc=Information%20Systems%20Student&descSize=14&descAlignY=58&animation=fadeIn" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:080610,25:160E27,55:38205D,80:6B3FA0,100:120B20&text=DZAKKI%20AHMAD%20FADHILLAH&fontSize=32&fontColor=F0E9FF&fontAlignY=40&desc=INFORMATION%20SYSTEMS%20STUDENT&descSize=13&descColor=C4A7FF&descAlignY=58&animation=twinkling" />
 
-<br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=400&size=14&duration=2800&pause=1000&color=B99AFF&center=true&vCenter=true&width=470&height=45&lines=Welcome+to+my+little+corner.;Learning+something+new+every+day.;Exploring+the+world+of+programming.;Just+getting+started..." />
-
-<br/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=400&size=13&duration=2500&pause=900&color=BCA0E8&center=true&vCenter=true&width=460&height=35&lines=Just+getting+started.;Learning+by+trying.;Curious+about+technology.;One+line+of+code+at+a+time." />
 
 <sub>Universitas Gunadarma · Indonesia</sub>
 
 <br/><br/>
 
 <a href="https://github.com/DzakkiFadhillah">
-<img src="https://img.shields.io/badge/GitHub-181321?style=for-the-badge&logo=github&logoColor=E9DDFF" />
+<img src="https://img.shields.io/badge/GitHub-0D0B14?style=flat-square&logo=github&logoColor=EDE9FE" />
 </a>
-<img src="https://img.shields.io/badge/Currently-Learning-24163A?style=for-the-badge&logoColor=white" />
+<a href="https://instagram.com/dzakahmdfdhl">
+<img src="https://img.shields.io/badge/Instagram-0D0B14?style=flat-square&logo=instagram&logoColor=C9A4FF" />
+</a>
 
 </div>
-
-<br/>
 
 ---
 
-<div align="center">
-
-### A little about me
-
-</div>
+### About
 
 I'm Dzakki, an Information Systems student with an interest in programming and technology.
 
-I enjoy exploring new things, trying out code, and learning how different technologies work.
+I've been learning and experimenting with different technologies through coursework and personal practice. Still a beginner, still making mistakes, and still figuring things out.
 
-Still a beginner, still learning, and enjoying the process.
+Mostly here to learn, build small things, and keep improving.
 
-<br/>
+### Exploring
 
 <div align="center">
-
-### What I've been exploring
-
 <img src="https://skillicons.dev/icons?i=java,js,html,css&theme=dark" />
-
-<br/>
-
-<sub>Just a few technologies I've tried along the way.</sub>
-
-<br/><br/>
-
-### My everyday tools
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" />
-
 </div>
 
-<br/>
+<sub>Some technologies I've tried and explored. Still learning the fundamentals.</sub>
+
+### Tools
+
+<div align="center">
+<img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" />
+</div>
 
 ---
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=13&duration=3500&pause=1200&color=9D83CB&center=true&vCenter=true&width=400&lines=No+rush.+Just+keep+learning.;Small+progress+is+still+progress.;See+you+around+%E2%9C%A8" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=12&duration=3000&pause=1000&color=9679BA&center=true&vCenter=true&width=390&height=30&lines=No+shortcuts%2C+just+practice.;Learning+at+my+own+pace.;More+to+come." />
 
-<br/><br/>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:35205C,45:120B20,100:05040A&height=140&section=footer&animation=fadeIn" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:6B3FA0,40:38205D,75:160E27,100:080610&animation=twinkling" />
 
 </div>
