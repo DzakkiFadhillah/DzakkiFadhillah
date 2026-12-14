@@ -49,3 +49,11 @@ Interested in programming and technology. Currently exploring different programm
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:6d3ab2,55:24123f,100:080810&height=90&section=footer" />
 
 </div>
+
+<div align="center">
+  <img
+    src="assets/profile-frame.svg"
+    width="220"
+    alt="Animated profile frame"
+  />
+</div>
