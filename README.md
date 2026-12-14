@@ -1,30 +1,28 @@
-\<div align="center">
+<div align="center">
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:080812,35:171044,70:312E81,100:6D28D9&height=210&section=header&text=Dzakki%20Fadhillah&fontSize=44&fontColor=FFFFFF&fontAlignY=38&desc=Aspiring%20Full%20Stack%20Developer&descSize=17&descAlignY=58&animation=fadeIn](https://capsule-render.vercel.app/api?type=waving\&color=0:080812,35:171044,70:312E81,100:6D28D9\&height=210\&section=header\&text=Dzakki%20Fadhillah\&fontSize=44\&fontColor=FFFFFF\&fontAlignY=38\&desc=Aspiring%20Full%20Stack%20Developer\&descSize=17\&descAlignY=58\&animation=fadeIn)" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080812,35:171044,70:312E81,100:6D28D9&height=210&section=header&text=Dzakki%20Fadhillah&fontSize=44&fontColor=FFFFFF&fontAlignY=38&desc=Aspiring%20Full%20Stack%20Developer&descSize=17&descAlignY=58&animation=fadeIn" width="100%"/>
 
-\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=600&lines=Learn+%E2%80%A2+Code+%E2%80%A2+Build+%E2%80%A2+Grow;Information+Systems+Student;Exploring+the+World+of+Development;One+Project+at+a+Time](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=16\&duration=3000\&pause=1000\&color=A78BFA\&center=true\&vCenter=true\&width=600\&lines=Learn+%E2%80%A2+Code+%E2%80%A2+Build+%E2%80%A2+Grow;Information+Systems+Student;Exploring+the+World+of+Development;One+Project+at+a+Time)." />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=600&lines=Learn+%E2%80%A2+Code+%E2%80%A2+Build+%E2%80%A2+Grow;Information+Systems+Student;Exploring+the+World+of+Development;One+Project+at+a+Time." />
 
-\</div>
+</div>
 
-\<br/>
+<br/>
 
-\<table width="100%"> \<tr> \<td width="23%" valign="top">
+<table width="100%"> <tr> <td width="23%" valign="top">
 
-\<div align="center">
+<div align="center">
 
-## DZAKKI
+DZAKKI
 
-**Fadhillah**
+Fadhillah
 
-`@DzakkiFadhillah`
+@DzakkiFadhillah
 
-\<img src="[https://img.shields.io/badge/STUDENT-Universitas%20Gunadarma-6D28D9?style=flat-square](https://img.shields.io/badge/STUDENT-Universitas%20Gunadarma-6D28D9?style=flat-square)"/>
+<img src="https://img.shields.io/badge/STUDENT-Universitas%20Gunadarma-6D28D9?style=flat-square"/>
 
-\</div>
+</div>
 
----
-
-**ABOUT**
+ABOUT
 
 Information Systems Student
 
@@ -34,133 +32,128 @@ Information Systems Student
 
 ⚡ Vibe Coder
 
-\<br/>
+<br/>
 
-**FOCUS**
+FOCUS
 
-- Web Development
-- Programming
-- Software Engineering
+Web Development
 
-\</td>
+Programming
 
-\<td width="52%" valign="top">
+Software Engineering
 
-## `>_` About Me
+</td>
 
-Hi! I'm **Dzakki Fadhillah** 👋
+<td width="52%" valign="top">
 
-An Information Systems student at **Universitas Gunadarma**, currently on my journey to becoming a Full Stack Developer.
+>_ About Me
+
+Hi! I'm Dzakki Fadhillah 👋
+
+An Information Systems student at Universitas Gunadarma, currently on my journey to becoming a Full Stack Developer.
 
 I enjoy learning new technologies, experimenting with code, solving problems, and building useful projects.
 
----
+💻 Tech Stack
 
-## 💻 Tech Stack
+Main Technologies
 
-**Main Technologies**
+<div align="center">
 
-\<div align="center">
+<img src="https://skillicons.dev/icons?i=html,css,js,php&theme=dark"/>
 
-\<img src="[https://skillicons.dev/icons?i=html,css,js,php&theme=dark](https://skillicons.dev/icons?i=html,css,js,php\&theme=dark)"/>
+</div>
 
-\</div>
+Development Tools
 
-**Development Tools**
+<div align="center">
 
-\<div align="center">
+<img src="https://skillicons.dev/icons?i=git,github,vscode,mysql&theme=dark"/>
 
-\<img src="[https://skillicons.dev/icons?i=git,github,vscode,mysql&theme=dark](https://skillicons.dev/icons?i=git,github,vscode,mysql\&theme=dark)"/>
+</div>
 
-\</div>
+📊 GitHub Stats
 
----
+<div align="center">
 
-## 📊 GitHub Stats
+<img src="https://github-readme-stats.vercel.app/api?username=DzakkiFadhillah&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=8B5CF6" width="100%"/>
 
-\<div align="center">
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=DzakkiFadhillah&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA" width="100%"/>
 
-\<img src="[https://github-readme-stats.vercel.app/api?username=DzakkiFadhillah&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=8B5CF6](https://github-readme-stats.vercel.app/api?username=DzakkiFadhillah\&show_icons=true\&theme=tokyonight\&hide_border=true\&bg_color=0D1117\&title_color=A78BFA\&icon_color=8B5CF6)" width="100%"/>
+</div>
 
-\<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=DzakkiFadhillah&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA](https://github-readme-stats.vercel.app/api/top-langs/?username=DzakkiFadhillah\&layout=compact\&theme=tokyonight\&hide_border=true\&bg_color=0D1117\&title_color=A78BFA)" width="100%"/>
+🎯 My Goals
 
-\</div>
+Improve my web development skills.
 
----
+Build real-world projects.
 
-## 🎯 My Goals
+Understand backend development.
 
-- [ ] Improve my web development skills.
-- [ ] Build real-world projects.
-- [ ] Understand backend development.
-- [ ] Master Java fundamentals.
-- [ ] Explore Go programming.
-- [ ] Become a Full Stack Developer.
+Master Java fundamentals.
 
-\</td>
+Explore Go programming.
 
-\<td width="25%" valign="top">
+Become a Full Stack Developer.
 
-## ⚡ Currently Exploring
+</td>
 
----
+<td width="25%" valign="top">
 
-**☕ Java**
+⚡ Currently Exploring
+
+☕ Java
 
 Object-Oriented Programming and application development.
 
-\<br/>
+<br/>
 
-**🐹 Go**
+🐹 Go
 
 Programming fundamentals and backend exploration.
 
-\<br/>
+<br/>
 
-**🌐 Web Development**
+🌐 Web Development
 
 Frontend, backend, and API development.
 
-\<br/>
+<br/>
 
-**🗄️ Database**
+🗄️ Database
 
 SQL and database management.
 
----
-
-## 💡 Fun Fact
+💡 Fun Fact
 
 I love coding, experimenting with new technologies, and learning something new.
 
-\<br/>
+<br/>
 
-\<div align="center">
+<div align="center">
 
-\<img src="[https://skillicons.dev/icons?i=codepen&theme=dark](https://skillicons.dev/icons?i=codepen\&theme=dark)" width="55"/>
+<img src="https://skillicons.dev/icons?i=codepen&theme=dark" width="55"/>
 
-\<br/>
+<br/>
 
-*"Small progress is still progress."*
+"Small progress is still progress."
 
-\</div>
+</div>
 
-\</td>
-\</tr>
-\</table>
+</td>
+</tr>
+</table>
 
----
+<div align="center">
 
-\<div align="center">
+LEARN · CODE · BUILD · GROW
 
-### LEARN · CODE · BUILD · GROW
+<img src="https://img.shields.io/badge/STATUS-ALWAYS%20LEARNING-6D28D9?style=for-the-badge&logo=github&logoColor=white"/>
 
-\<img src="[https://img.shields.io/badge/STATUS-ALWAYS%20LEARNING-6D28D9?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/STATUS-ALWAYS%20LEARNING-6D28D9?style=for-the-badge\&logo=github\&logoColor=white)"/>
+<br/><br/>
 
-\<br/>\<br/>
+Thanks for visiting my GitHub profile! 🚀
 
-**Thanks for visiting my GitHub profile!** 🚀
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6D28D9,50:312E81,100:080812&height=100&section=footer" width="100%"/>
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:6D28D9,50:312E81,100:080812&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:6D28D9,50:312E81,100:080812\&height=100\&section=footer)" width="100%"/>
-
-\</div>
+</div>
