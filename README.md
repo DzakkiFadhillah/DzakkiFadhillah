@@ -35,7 +35,7 @@ Interested in programming and technology. Currently exploring different programm
 <h3 align="center">PROGRAMMING LANGUAGES</h3>
 
 <div align="center">
-<img src="https://skillicons.dev/icons?i=html,css,js,java,python&theme=dark" />
+<img src="https://skillicons.dev/icons?i=html,css,js,Go,python&theme=dark" />
 </div>
 
 <br/>
